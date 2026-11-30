@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AniLite | Keşfet</title>
+  <meta name="description" content="Bu sezonun animelerini ve tüm zamanların en iyilerini keşfet, beğendiklerini kendi listene ekle.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="AniLite logosu" width="36" height="36">
+        <span>AniLite</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Keşfet</a></li>
+          <li><a href="takvim.html">Takvim</a></li>
+          <li><a href="liste.html">Listem</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Koyu temaya geç">☾</button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker">Sezonun animeleri tek sayfada</p>
+        <h1>Keşfet</h1>
+        <p class="lead">Bu sezon yayınlanan ve tüm zamanların en sevilen animelerine göz at. Beğendiklerini listene ekle, izlediğin bölümleri takip et.</p>
+      </div>
+      <img class="hero-image" src="img/hero.svg" alt="Hız çizgileri arasında kırmızı bir yıldız, konuşma balonu ve oynatma ekranı bulunan manga karesi çizimi" width="400" height="300">
+    </section>
+
+    <section class="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title" class="visually-hidden">AniLite nasıl kullanılır?</h2>
+      <article class="step">
+        <span class="step-number">1</span>
+        <h3>Keşfet</h3>
+        <p>Bu sezonun animelerine ya da en yüksek puanlılara göz at, adıyla ara.</p>
+      </article>
+      <article class="step">
+        <span class="step-number">2</span>
+        <h3>Listene ekle</h3>
+        <p>Beğendiğin animeyi tek tıkla listene ekle, detay sayfasında özetini oku.</p>
+      </article>
+      <article class="step">
+        <span class="step-number">3</span>
+        <h3>Takip et</h3>
+        <p>İzlediğin bölümleri işaretle, bitirdiklerine puan ver, yeni bölümleri takvimden izle.</p>
+      </article>
+    </section>
+
+    <section class="browse" aria-labelledby="results-title">
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Liste seçimi">
+          <button class="tab is-active" type="button" data-tab="season" aria-pressed="true">Bu Sezon</button>
+          <button class="tab" type="button" data-tab="top" aria-pressed="false">En İyiler</button>
+        </div>
+        <form class="search" id="search-form" role="search">
+          <label class="visually-hidden" for="search-input">Anime ara</label>
+          <input type="search" id="search-input" placeholder="Anime ara..." autocomplete="off">
+          <button class="btn btn--primary" type="submit">Ara</button>
+        </form>
+        <div class="filter">
+          <label for="type-filter">Tür</label>
+          <select id="type-filter">
+            <option value="all">Tümü</option>
+            <option value="TV">TV</option>
+            <option value="MOVIE">Film</option>
+            <option value="OVA">OVA</option>
+            <option value="ONA">ONA</option>
+            <option value="SPECIAL">Özel</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-head">
+        <h2 id="results-title">Bu Sezon</h2>
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+      </div>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 AniLite</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/list.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

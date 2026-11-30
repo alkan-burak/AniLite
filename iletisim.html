@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AniLite | İletişim</title>
+  <meta name="description" content="AniLite hakkında öneri, hata bildirimi ya da soru göndermek için iletişim formu.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="AniLite logosu" width="36" height="36">
+        <span>AniLite</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Keşfet</a></li>
+          <li><a href="takvim.html">Takvim</a></li>
+          <li><a href="liste.html">Listem</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Koyu temaya geç">☾</button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+    <main id="main" class="container">
+    <section class="page-head">
+      <p class="kicker">Bize yaz</p>
+      <h1>İletişim</h1>
+      <p class="lead">Bir öneri, hata bildirimi ya da sorun mu var? Formu doldur, yazdıkların sen gönderene kadar taslak olarak saklanır.</p>
+    </section>
+
+    <div class="contact-layout">
+      <form id="contact-form" class="panel contact-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Ad Soyad</label>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="name-error">
+            <p class="field-error" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="email">E-posta</label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+            <p class="field-error" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="field field--wide">
+            <label for="topic">Konu</label>
+            <select id="topic" name="topic" required aria-describedby="topic-error">
+              <option value="">Seçiniz</option>
+              <option value="oneri">Öneri</option>
+              <option value="hata">Hata bildirimi</option>
+              <option value="diger">Diğer</option>
+            </select>
+            <p class="field-error" id="topic-error" aria-live="polite"></p>
+          </div>
+          <div class="field field--wide">
+            <label for="message">Mesaj</label>
+            <textarea id="message" name="message" required minlength="10" maxlength="500" rows="5" aria-describedby="message-error"></textarea>
+            <p class="field-error" id="message-error" aria-live="polite"></p>
+          </div>
+        </div>
+        <button class="btn btn--primary" type="submit">Gönder</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+
+      <aside class="panel contact-info">
+        <h2>Nasıl yardımcı olabiliriz?</h2>
+        <ul class="info-list">
+          <li><strong>Öneri:</strong> Sitede görmek istediğin bir özellik.</li>
+          <li><strong>Hata bildirimi:</strong> Çalışmayan bir düğme ya da yanlış görünen bir sayfa.</li>
+          <li><strong>Diğer:</strong> Aklına takılan her şey.</li>
+        </ul>
+        <p class="muted">Bu bir demo sitedir; mesajlar bir sunucuya gönderilmez.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 AniLite</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

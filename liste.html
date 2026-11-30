@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AniLite | Listem</title>
+  <meta name="description" content="İzlediğin ve izlemeyi bitirdiğin animeleri takip et, bölüm ilerlemeni ve puanlarını kaydet.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="AniLite logosu" width="36" height="36">
+        <span>AniLite</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Keşfet</a></li>
+          <li><a href="takvim.html">Takvim</a></li>
+          <li><a href="liste.html">Listem</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Koyu temaya geç">☾</button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+    <main id="main" class="container">
+    <section class="page-head">
+      <p class="kicker">Kişisel takip</p>
+      <h1>Listem</h1>
+      <p class="lead">Eklediğin animeler bu tarayıcıda saklanır. Bölüm ilerlemeni güncelle, bitirdiklerine puan ver.</p>
+    </section>
+
+    <section aria-label="Liste girdileri">
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Durum seçimi">
+          <button class="tab is-active" type="button" data-status="all" aria-pressed="true">Tümü <span class="tab-count" id="count-all">0</span></button>
+          <button class="tab" type="button" data-status="watching" aria-pressed="false">İzliyorum <span class="tab-count" id="count-watching">0</span></button>
+          <button class="tab" type="button" data-status="completed" aria-pressed="false">İzledim <span class="tab-count" id="count-completed">0</span></button>
+        </div>
+        <div class="search">
+          <label class="visually-hidden" for="list-search">Listede ara</label>
+          <input type="search" id="list-search" placeholder="Listede ara..." autocomplete="off">
+        </div>
+        <div class="filter">
+          <label for="list-sort">Sırala</label>
+          <select id="list-sort">
+            <option value="score-desc">Puan: yüksekten alçağa</option>
+            <option value="score-asc">Puan: alçaktan yükseğe</option>
+            <option value="title">Ada göre A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div id="list-items"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 AniLite</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js" defer></script>
+  <script src="js/list.js" defer></script>
+  <script src="js/mylist.js" defer></script>
+</body>
+</html>
