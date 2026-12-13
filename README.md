@@ -78,21 +78,33 @@ img/               favicon.svg, hero.svg ve ekran görüntüleri
 
 ## Ekran görüntüleri
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-54-51-image.png)
+### Keşfet (açık tema)
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-57-49-image.png)
+![Keşfet sayfası açık temada: tanıtım alanı, Nasıl çalışır kartları, sekmeler ve arama](img/ekran-goruntuleri/kesfet-acik-tema.png)
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-55-14-image.png)
+### Keşfet (koyu tema)
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-55-39-image.png)
+![Keşfet sayfası koyu temada](img/ekran-goruntuleri/kesfet-koyu-tema.png)
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-56-35-image.png)
+### Keşfet: anime kartları
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-56-10-image.png)
+![Bu sezonun animelerini gösteren kart ızgarası, puan rozetleri ve Listeme ekle düğmeleri](img/ekran-goruntuleri/kesfet-kartlar.png)
 
-![](C:\Users\Casper\AppData\Roaming\marktext\images\2026-12-13-20-56-52-image.png)
+### Takvim
 
-<EKRAN_GORUNTULERI>
+![Haftalık yayın takvimi: yedi gün sütunu, bugün vurgusu ve geri sayımlar](img/ekran-goruntuleri/takvim.png)
+
+### Listem (boş liste)
+
+![Listem sayfası liste boşken: Listen boş mesajı ve Keşfet'e git düğmesi](img/ekran-goruntuleri/listem-bos.png)
+
+### Listem (anime eklenmiş)
+
+![Listem sayfasında bir anime: bölüm sayacı, İzledim olarak işaretle ve Sil düğmeleri](img/ekran-goruntuleri/listem.png)
+
+### İletişim
+
+![İletişim sayfası: doğrulamalı form ve yardım kutusu](img/ekran-goruntuleri/iletisim.png)
 
 ## Yapay zekâ kullanımı
 
@@ -107,8 +119,6 @@ Bu projede yapay zekâ aracı olarak **[araç adı]** kullandım. Aşağıda han
 **JavaScript.** API'ye `fetch` ile nasıl istek atılacağını ve gelen verinin sayfaya nasıl yazılacağını yapay zekâya anlattırdım. Kodun bir kısmını ben yazdım: **[kendi yazdığın kısımlar]**. Geri kalanını yapay zekâ yazdı, benim yazdığım kısımlardaki hataları da düzelterek kodu son haline getirdi.
 
 **Görseller.** Site simgesi (`favicon.svg`) ve ana sayfadaki çizim (`hero.svg`) yapay zekâ ile hazırlandı.
-
-<BEYAN>
 
 ## Bilinen sınırlamalar
 
