@@ -108,7 +108,7 @@ img/               favicon.svg, hero.svg ve ekran görüntüleri
 
 ## Yapay zekâ kullanımı
 
-Bu projede yapay zekâ aracı olarak **[araç adı]** kullandım. Aşağıda hangi bölümde nasıl kullandığımı ve hangi kısımları kendim yaptığımı yazdım.
+Bu projede yapay zekâ aracı olarak Claude Sonnet 5.5 kullandım. Aşağıda hangi bölümde nasıl kullandığımı ve hangi kısımları kendim yaptığımı yazdım.
 
 **Fikir ve planlama.** Sitenin konusunu ve olmasını istediğim özellikleri ben belirledim: anime listesi, izlenen bölüm takibi, puanlama, puana göre sıralama ve haftalık yayın takvimi. Bu özellikleri yapay zekâ aracına yazıp adım adım bir kodlama planı hazırlattım. Sonra planı ödev belgesiyle karşılaştırttım, eksik kalan maddeleri plana ekledik.
 
@@ -116,7 +116,7 @@ Bu projede yapay zekâ aracı olarak **[araç adı]** kullandım. Aşağıda han
 
 **CSS.** Önce derste yaptığımız W3Schools alıştırmalarına benzer senaryolar hazırlatıp stilleri kendim yazmayı denedim. Ancak sitenin iyi görünmesi için gereken stil sayısı çok fazlaydı ve bazı teknikleri henüz bilmiyordum. Bu yüzden `style.css` dosyasının büyük bölümünü yapay zekâ yazdı.
 
-**JavaScript.** API'ye `fetch` ile nasıl istek atılacağını ve gelen verinin sayfaya nasıl yazılacağını yapay zekâya anlattırdım. Kodun bir kısmını ben yazdım: **[kendi yazdığın kısımlar]**. Geri kalanını yapay zekâ yazdı, benim yazdığım kısımlardaki hataları da düzelterek kodu son haline getirdi.
+**JavaScript.** API'ye `fetch` ile nasıl istek atılacağını ve gelen verinin sayfaya nasıl yazılacağını yapay zekâya anlattırdım. Kodun bir kısmını ben yazdım. Geri kalanını yapay zekâ yazdı, benim yazdığım kısımlardaki hataları da düzelterek kodu son haline getirdi.
 
 **Görseller.** Site simgesi (`favicon.svg`) ve ana sayfadaki çizim (`hero.svg`) yapay zekâ ile hazırlandı.
 
